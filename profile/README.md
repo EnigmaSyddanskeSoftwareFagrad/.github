@@ -1,4 +1,4 @@
-# Enigma - Software Student Council at SDU
+# Enigma - SSF
 
 **Enigma - Syddanske Softwarestuderendes Fagråd** is the student organization for Software Engineering, Software Technology, and Software Ph.D. students at the Mærsk Mc-Kinney Møller Institute (MMMI), University of Southern Denmark in Odense.
 
